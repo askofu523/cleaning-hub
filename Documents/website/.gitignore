@@ -1,0 +1,13 @@
+.next
+node_modules
+.env
+.env.local
+coverage
+dist
+*.log
+prisma/dev.db
+.vercel
+build
+npm-debug.log
+yarn.lock
+pnpm-lock.yaml
